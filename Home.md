@@ -1,1 +1,1 @@
-Welcome to the Drumbox wiki!
+[Editer du texte sur github](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
